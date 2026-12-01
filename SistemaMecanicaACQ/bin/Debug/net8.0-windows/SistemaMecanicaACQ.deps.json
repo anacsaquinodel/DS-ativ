@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SistemaMecanicaACQ/1.0.0": {
+        "runtime": {
+          "SistemaMecanicaACQ.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SistemaMecanicaACQ/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
